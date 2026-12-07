@@ -1,0 +1,9 @@
+# /Ayesha Dental & Medical Care/
+
+Canonical Origin: https://haseeb-demo.github.io/ayesha-dental-medical-care
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/ayesha-dental-medical-care/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/ayesha-dental-medical-care/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/ayesha-dental-medical-care/robots.txt): Crawler rules and permissions.
